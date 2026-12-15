@@ -1,5 +1,5 @@
 # Middle-Age-Paleogeography
-This package reconstructs 1.8-0.8 Ga anorthosites, A-type granites and HT-UHT metamorphic rocks to their formation-age positions and quantifies their distance to subduction zones in Zhu et al., Earth-Science Reviews, 2026 (https://doi.org/ 10.1016/j.earscirev.2026.105800). 
+This package reconstructs 1.8-0.8 Ga anorthosites, A-type granites and HT-UHT metamorphic rocks to their formation-age positions and quantifies their distance to subduction zones in Zhu et al., Earth-Science Reviews, 2026 (https://doi.org/10.1016/j.earscirev.2026.105800). 
 
 Three scripts reconstruct samples in all_data_compiled.xlsx to their positions at the time of their formation, using the Cao et al. (2024) plate model, and then 
 (1) export the reconstructed positions and related quantities to Excel (export_paleo.py), and 
