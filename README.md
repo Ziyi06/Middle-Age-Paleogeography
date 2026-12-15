@@ -1,7 +1,7 @@
 # Middle-Age-Paleogeography
-This package reconstructs 1.8-0.8 Ga anorthosites, A-type granites and HT-UHT metamorphic rocks to their formation-age positions and quantifies their distance to subduction zones in Zhu et al., Earth-Science Reviews, 2026 ([10.1016/j.earscirev.2026.105800](https://doi.org/ 10.1016/j.earscirev.2026.105800)). 
+This package reconstructs 1.8-0.8 Ga anorthosites, A-type granites and HT-UHT metamorphic rocks to their formation-age positions and quantifies their distance to subduction zones in Zhu et al., Earth-Science Reviews, 2026 (https://doi.org/ 10.1016/j.earscirev.2026.105800). 
 
-This folder contains three scripts that reconstruct the samples in all_data_compiled.xlsx to their positions at the time they formed, using the Cao et al. (2024) plate model, and then 
+Three scripts reconstruct samples in all_data_compiled.xlsx to their positions at the time of their formation, using the Cao et al. (2024) plate model, and then 
 (1) export the reconstructed positions and related quantities to Excel (export_paleo.py), and 
 (2) plot them on paleogeographic maps (Fig6_8_paleo_map.py and FigS_individual.py)
 
@@ -165,4 +165,4 @@ Cao, X., Collins, A.S., Pisarevsky, S., Flament, N., Li, S., Hasterok, D. and
 Müller, R.D. (2024), Earth's tectonic and plate boundary evolution over 1.8 billion years,
 Geoscience Frontiers, 15, 101922 ("Cao2024" in plate-model-manager / GPlately).
 
-Software: GPlately and pyGPlates (EarthByte group); plate-model-manager.
+Software: GPlately and pyGPlates; plate-model-manager.
