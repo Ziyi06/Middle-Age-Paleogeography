@@ -1,6 +1,7 @@
 """
-make 5*2 plots for 1.8-1.3 Ga (or 1.3-0.8 Ga), 
-each panel showing different time slices and contains three rock types
+These codes are used to make 5*2 plots for 1.8-1.3 Ga (or 1.3-0.8 Ga), with 
+each panel showing different 50-Myr time slices and three rock types in the compiled datasets. 
+Reproduce Figure S2-3 (Cao et al., 2024) and Figure S6-7 (Müller et al., 2025) in Supplementary Information. 
 """
 from paths import *
 import numpy as np
