@@ -254,17 +254,15 @@ def plot_paleo_map(time=0, age_range=(800, 1800), model_name='Muller2019',
         plt.show()
 
 model_name="Cao2024"   
-loc_list = [ccrs.Mollweide(central_longitude=140), ccrs.Orthographic(140, 0), 
-            ccrs.Orthographic(-125, 15), ccrs.Orthographic(-125, 15),
-            ccrs.Orthographic(-125, 15)]
+loc_list = [ccrs.Mollweide(central_longitude=140), ccrs.Orthographic(-125, 15), 
+            ccrs.Orthographic(-125, 15), ccrs.Orthographic(-125, 15)]
 
 set1 = [0, [800, 1800], loc_list[0]]  # the present-day map with all samples between 800-1800 Ma
-set2 = [1000, [900, 1100], loc_list[1]]  # the paleo map at 1000 Ma with all samples between 900-1100 Ma
-set3 = [1350, [1300, 1400], loc_list[2]]  # the paleo map at 1350 Ma with all samples between 1300-1400 Ma
-set4 = [1500, [1400, 1600], loc_list[3]]  # the paleo map at 1500 Ma with all samples between
-set5 = [1650, [1600, 1700], loc_list[4]]  # the paleo map at 1650 Ma with all samples between 1600-1700 Ma
+set2 = [1300, [1200, 1400], loc_list[2]]  # the paleo map at 1300 Ma with all samples between 1200-1400 Ma
+set3 = [1500, [1400, 1600], loc_list[3]]  # the paleo map at 1500 Ma with all samples between 1400-1600 Ma
+set4 = [1700, [1600, 1800], loc_list[4]]  # the paleo map at 1700 Ma with all samples between 1600-1800 Ma
 
-set = set5
+set = set4
 
 ## choice one: ccrs.Mollweide(central_longitude=190) and if3plot=1, to see broad distribution of all samples
 ## choice two: use more rounded projection and if3plot=0, to see more details of the distribution of samples at each time slice
