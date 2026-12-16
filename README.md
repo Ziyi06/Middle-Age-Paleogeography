@@ -1,9 +1,10 @@
 # Middle-Age-Paleogeography
-This package reconstructs 1.8-0.8 Ga anorthosites, A-type granites and HT-UHT metamorphic rocks to their formation-age positions and quantifies their distance to subduction zones in Zhu et al., Earth-Science Reviews, 2026 (https://doi.org/10.1016/j.earscirev.2026.105800). 
+This package reconstructs 1.8-0.8 Ga anorthosites, A-type granites and HT-UHT metamorphic rocks to their formation-age positions and quantifies their distance to the coeval subduction zones in Zhu et al., Earth-Science Reviews, 2026 (https://doi.org/10.1016/j.earscirev.2026.105800). 
 
 Three scripts reconstruct samples in all_data_compiled.xlsx to their positions at the time of their formation, using the Cao et al. (2024) or Müller et al. (2025) plate model, and then 
 (1) export the reconstructed positions and related quantities to Excel (export_paleo.py), and 
-(2) plot them on paleogeographic maps (Fig6_8_paleo_map.py and FigS_individual.py)
+(2) plot them on paleogeographic maps using 200-Myr window in different panels (Fig6_8_paleo_map.py),
+(3) plot them on paleogeographic maps using 50-Myr window all together in each panel (FigS_individual.py)
 
 All three use shared functions in config_paleomap.py and folder paths in paths.py, so these two files must be in the same folder as the scripts.
 
@@ -155,7 +156,7 @@ Cao, X., Collins, A.S., Pisarevsky, S., Flament, N., Li, S., Hasterok, D. and
 Müller, R.D. (2024), Earth's tectonic and plate boundary evolution over 1.8 billion years,
 Geoscience Frontiers, 15, 101922. (https://doi.org/10.1016/j.gsf.2024.101922)
 
-Müller, R. D., Dutkiewicz, A., Farkaš, J., Loehr, S., & Merdith, A. S. (2025). 
+Müller, R. D., Dutkiewicz, A., Farkaš, J., Loehr, S. and Merdith, A. S. (2025). 
 Mid-Proterozoic expansion of passive margins and reduction in volcanic outgassing supported 
 marine oxygenation and eukaryogenesis. Earth and Planetary Science Letters, 672, 119683. 
-(10.1016/j.epsl.2025.119683)
+(https://doi.org/10.1016/j.epsl.2025.119683)
