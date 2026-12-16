@@ -1,4 +1,6 @@
-
+"""
+These scripts are used to draw Figs. 6-8 in the main text of Zhu et al., 2026
+"""
 from paths import *
 import numpy as np
 import matplotlib
