@@ -124,8 +124,7 @@ The following options can be adjusted in the function call at the bottom of the 
 
 The number of samples of each rock type in the chosen age range is printed in the console.
 Symbols are the same as in new_FigS_indi_combine.py (section 6).
-The plume stars of Figures 6-8 are not drawn by this script; their positions are listed in
-section 4 (plumes_loc in config_paleomap.py).
+The plume stars of Figures 6-8 are not drawn by this script.
 
 -----------------------
 # 6. FigS_individual.py
